@@ -1,0 +1,13 @@
+{
+  "name": "yourname/woo-custom-cart",
+  "description": "WooCommerce custom floating cart popup",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "WCC\\": "src/"
+    }
+  },
+  "require": {
+    "php-di/php-di": "^7.1"
+  }
+}
